@@ -1,0 +1,146 @@
+[
+ {
+  "bundle": "e196-adaptive-lml-gp-organism-2026-11-24",
+  "seal": "OMEGA-000000147",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-24T18:00:58Z",
+  "sealed_merkle_root": "2aaed5342bd7244e533a25c3f15254e565ce6f4566ca107fc75353aeb21d4d66",
+  "root_matches": true,
+  "study_verdict": "ADAPTIVE_MULTIDOMAIN_RSI_NOT_FULLY_SUPPORTED"
+ },
+ {
+  "bundle": "e195-multidomain-rsi-organism-2026-11-24",
+  "seal": "OMEGA-000000145",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-24T17:28:18Z",
+  "sealed_merkle_root": "8ea480c4b133914241c376014f76244244b6c4d00aab13015e668b11f14eb332",
+  "root_matches": true,
+  "study_verdict": "MULTIDOMAIN_RSI_NOT_FULLY_SUPPORTED"
+ },
+ {
+  "bundle": "e187-strengthened-learner-2026-11-24",
+  "seal": "OMEGA-000000144",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-24T17:27:56Z",
+  "sealed_merkle_root": "772ab7df5903bf3c5e5459fc1bec795343e63a4aea91bf10657f19013c0054f0",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "e185-audit-of-e184-2026-11-24",
+  "seal": "OMEGA-000000135",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-24T16:23:07Z",
+  "sealed_merkle_root": "9c4d946362746b7210851cb813a68f36495e004ad2ab3f9d522fb7ca8c0c821e",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "e181-compounding-chains-2026-11-24",
+  "seal": "OMEGA-000000159",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-24T19:47:50Z",
+  "sealed_merkle_root": "b07d8984f330e45c4fdd7d03d6aeb4f91dc1a0bd940c6c32102b34ff55c33440",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "e180-prereg-chain-2026-11-24",
+  "seal": "OMEGA-000000142",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-24T17:11:15Z",
+  "sealed_merkle_root": "4a6fcf30d73ab4c787dfe1d75aecb1737ac1b2528192bf76a6c5767a4597cc80",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "e157-research-organism-2026-11-23",
+  "seal": "OMEGA-000000088",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-23T21:15:44Z",
+  "sealed_merkle_root": "ad34e32f77c51edab7c5e403a66ccb10eca4c1c0d036bdbad56878b0e78ddedf",
+  "root_matches": true,
+  "study_verdict": "REJECTED"
+ },
+ {
+  "bundle": "e156-atlas-replication-2026-11-23",
+  "seal": "OMEGA-000000085",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-23T21:15:43Z",
+  "sealed_merkle_root": "e9b6c8276e0f6408b833288a63feffaad4642115c8f5eced92a2ab0408b6f513",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "e155-superorganism-test-2026-11-23",
+  "seal": "OMEGA-000000099",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-24T01:14:53Z",
+  "sealed_merkle_root": "c5fee9a64716f8297e89e43a7230c54a62157f80590ecf730c6154d7045ed515",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "e155-superorganism-preregistration-2026-11-23",
+  "seal": "OMEGA-000000086",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-23T21:15:43Z",
+  "sealed_merkle_root": "b95afb1137ac2445876da0066c7ff38705538da9bce66fe9daba6253f483f228",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "e154-claude-research-r2-2026-11-23",
+  "seal": "OMEGA-000000087",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-23T21:15:43Z",
+  "sealed_merkle_root": "adb1d3f9a6a1bd1051d7dd2f36575b8be205865426f37e58d8555cb5e7826887",
+  "root_matches": true,
+  "study_verdict": "PASS"
+ },
+ {
+  "bundle": "e154-claude-research-phase1-2026-11-23",
+  "seal": "OMEGA-000000090",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-23T21:15:44Z",
+  "sealed_merkle_root": "7b99d6a0252d0c081409858cb670be468b00d5c9fd1f9aedb34aca375eaff392",
+  "root_matches": true,
+  "study_verdict": "PASS"
+ },
+ {
+  "bundle": "e152-compounding-code-2026-11-23",
+  "seal": "OMEGA-000000083",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-23T21:13:35Z",
+  "sealed_merkle_root": "97fd1dc619a50efc1dd08a0f89ad408df552c6dc297f58ea97e52ae378e9256a",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "e151-self-writing-research-2026-11-23",
+  "seal": "OMEGA-000000084",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-23T21:14:05Z",
+  "sealed_merkle_root": "13cdb17c44dbf9a3dfb185dbcfe379ea2d002178e8d61d1135e92133d36dd71e",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "e150-recursive-research-2026-11-22",
+  "seal": "OMEGA-000000082",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-23T21:12:57Z",
+  "sealed_merkle_root": "f990aef92e47c18589607bf245b075c3e107ac2c42eda51de947d86268a65848",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "e135-real-tier12-2026-12-01",
+  "seal": "OMEGA-000001335",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T01:03:07Z",
+  "sealed_merkle_root": "ab83287798965a69bbe22861ff0d0e482217b927b579f93f778a4fbba86ccd87",
+  "root_matches": true,
+  "study_verdict": "E135_TIER12_REAL_SUPPORTED"
+ }
+]
