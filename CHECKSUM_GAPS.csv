@@ -1,0 +1,19 @@
+list,listed_file,listed_sha256,finding,public_copy_repository,public_copy_path,in_private_archive
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,verify_e157_offline.py,75add7c563dce344c54eb7b73d66e4b996c9bc7d02b9fa29683a5705ef6db154,differs,cain-42-e100-199,e157/verify_e157_offline.py,yes
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,procedure_G0.py,2ba9622c2a70b85dc5bb51fcf66e50fca2902dc419f0058b7542a981343719f5,public copy in another repository,cain-42-e100-199,e157/procedure_G0.py,no
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,procedure_adaptive.py,965a5ca4fd810285b4e74e9fbe5a361459976de193d0ad4c01919584d5e5a3c4,public copy in another repository,cain-42-e100-199,e157/procedure_adaptive.py,no
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,procedure_contextual.py,78b7964d06e585a1785c540461a9335f0619d9080790617393acc396dbfb49ef,public copy in another repository,cain-42-e100-199,e157/procedure_contextual.py,no
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,procedure_early.py,4e1824bf38c5f3a2227e2ee3f538f353ea7d19f474d591d64f01438b2955dfa2,public copy in another repository,cain-42-e100-199,e157/procedure_early.py,no
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,procedure_failure_aware.py,58d697ec5fe6dd7f4f9e2f7b11115e028cfe9f2c3279098dcaafa01de8ec855d,public copy in another repository,cain-42-e100-199,e157/procedure_failure_aware.py,no
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,procedure_memory_safe.py,a49e069f65e049e81523f8b5d1ba4b08ae71a0125e4f6f9015e4f8d0ec98bdd3,public copy in another repository,cain-42-e100-199,e157/procedure_memory_safe.py,no
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,procedure_model_prior.py,81a2c72fac26a23150b42ce2b307fb3cf053c59ade84c192917cb0a53d8cc578,public copy in another repository,cain-42-e100-199,e157/procedure_model_prior.py,no
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,procedure_random.py,2ba9622c2a70b85dc5bb51fcf66e50fca2902dc419f0058b7542a981343719f5,public copy in another repository,cain-42-e100-199,e157/procedure_G0.py,no
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,procedure_sweep.py,036415e597b520fa12f22f917d620946600dfec6e25a2bbdbe4af96d35e9a3c4,public copy in another repository,cain-42-e100-199,e157/procedure_sweep.py,no
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,source_diffs/adaptive.diff,aebadc0250dc66cc714a219bf81505a6b16b1e373dfbbb1ed94ec5a91c438475,no public copy,,,yes
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,source_diffs/contextual.diff,4ef5a840d307b80927864bfd4bb0620c61650681b603fb861e46b32d813cd099,no public copy,,,yes
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,source_diffs/early.diff,573a1c80053ea7ab26b4e38e2e30d1be9b751582155efa2db426adc06def0431,no public copy,,,yes
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,source_diffs/failure_aware.diff,657a34d70ab1ae9969686f1e16b6b3248fd754b890f50da7d024cd0badc8265e,no public copy,,,yes
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,source_diffs/memory_safe.diff,b7551d90f1241c9e5fb625f0b8ff4309b33e553eeecefa239908600478d079b3,no public copy,,,yes
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,source_diffs/model_prior.diff,df007d90a8ef770b8694ab080f8c46e0c0a32f2e0f236b714b5ade39e475de57,no public copy,,,yes
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,source_diffs/random.diff,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,public copy in another repository,cain-42-rsi-governed-memory-docket,.nojekyll,no
+bundles/e157-research-organism-2026-11-23/MANIFEST_V1_ORIGINAL.json,source_diffs/sweep.diff,801bfeb5d6b6c609a2d4fefa145b6b1901f3b8bba17144ca504a16f06dd81571,no public copy,,,yes
